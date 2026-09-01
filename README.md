@@ -1,4 +1,4 @@
-# Hi, I'm Aashi 👋
+# Hi, I'm Kaveri 👋
 
 ### Computer Science and Business Systems Student | Full Stack Developer | AI/ML & IoT Enthusiast
 
