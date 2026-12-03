@@ -1,4 +1,4 @@
-# Hi, I'm Kaveri 👋
+# Hi, I'm Kaveri 
 
 ### Computer Science and Business Systems Student | Full Stack Developer | AI/ML & IoT Enthusiast
 
@@ -27,9 +27,9 @@ Arduino • Git • GitHub
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 👗 BE-A-DESIGNER
+###  BE-A-DESIGNER
 
 A platform that connects users with tailors and allows users to design dresses, manage previous designs, and communicate with tailors.
 
@@ -37,7 +37,7 @@ A platform that connects users with tailors and allows users to design dresses, 
 
 ---
 
-### ☀️ AI Solar Panel Cleaning Detection
+###  AI Solar Panel Cleaning Detection
 
 An AI-based system that detects dirt on solar panels and helps trigger the cleaning mechanism when required.
 
@@ -45,7 +45,7 @@ An AI-based system that detects dirt on solar panels and helps trigger the clean
 
 ---
 
-### 💡 Startup Idea Validator
+###  Startup Idea Validator
 
 A web-based concept for evaluating startup ideas and providing structured feedback to help users validate their ideas.
 
@@ -53,7 +53,7 @@ A web-based concept for evaluating startup ideas and providing structured feedba
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Data Structures & Algorithms
 - Full Stack Development
@@ -63,17 +63,17 @@ A web-based concept for evaluating startup ideas and providing structured feedba
 
 ---
 
-## 🎯 Career Interests
+##  Career Interests
 
 Software Development • Full Stack Development • AI/ML • IoT
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 - 💼 LinkedIn: Add your LinkedIn here
 - 📧 Email: Add your professional email here
 
 ---
 
-⭐ Thanks for visiting my profile!
+ Thanks for visiting my profile!
